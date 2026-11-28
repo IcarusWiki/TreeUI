@@ -1360,6 +1360,14 @@ data.nodes = {
         y = 150,
         desc = "A convenient cooking solution for a prospector on the go.",
     },
+    ["Workshop_Hydrazine_Dehumidifer"] = {
+        name = "MXC Dehumidifier",
+        icon = "T_ITEM_Hydrozine_Dehumidifier",
+        tree = "Workshop_Deployables",
+        x = 530,
+        y = 10,
+        desc = "A handy piece of equipment that runs off of a Hydrazine canister. Supports extended cave habitation by providing protection against cavern-dwelling parasites.",
+    },
     ["Workshop_Hydrazine_Heater"] = {
         name = "MXC Camping Heater",
         icon = "T_ITEM_Workshop_Heater",
@@ -2964,6 +2972,7 @@ data.connections = {
     { from = "Workshop_Hammer_Shengong_Alpha", to = "Workshop_Hammer_Larkwell" },
     { from = "Workshop_Hammer_Shengong_Beta", to = "Workshop_Hammer_Larkwell" },
     { from = "Workshop_Hydrazine_Canister", to = "Workshop_Hydrazine_Cooker" },
+    { from = "Workshop_Hydrazine_Canister", to = "Workshop_Hydrazine_Dehumidifer" },
     { from = "Workshop_Hydrazine_Cooker", to = "Workshop_Hydrazine_Heater" },
     { from = "Workshop_Knife_Inaris_Delta_0", to = "Workshop_Axe_Knife_Inaris_Bravo" },
     { from = "Workshop_Knife_Inaris_Delta_0", to = "Workshop_Knife_Inaris_Charlie" },

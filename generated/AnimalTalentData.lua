@@ -1037,7 +1037,7 @@ data.nodes = {
         x = 530,
         y = 270,
         desc = "Movement Speed while hauling a cart",
-        levels = "4% Movement Speed while Pulling Cart\\n10% Movement Speed while Pulling Cart\\n20% Movement Speed while Pulling Cart",
+        levels = "+4% Movement Speed while Pulling Cart\\n+10% Movement Speed while Pulling Cart\\n+20% Movement Speed while Pulling Cart",
     },
     ["Creature_Buffalo_DamageReduction"] = {
         name = "Thick Hide",
