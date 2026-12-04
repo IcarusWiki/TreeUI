@@ -2718,7 +2718,7 @@ data.nodes = {
         tree = "Workshop_Sickles",
         x = 730,
         y = 310,
-        desc = "A sickle which emits heats thanks to its obsidian core.",
+        desc = "A sickle which emits heat thanks to its obsidian core.",
     },
     ["Workshop_Sickle_Inaris_03"] = {
         name = "Inaris \"Icy\" Sickle",

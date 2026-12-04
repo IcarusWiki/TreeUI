@@ -777,7 +777,7 @@ data.nodes = {
         tree = "Blueprint_T2_Crafting",
         x = 4485,
         y = 10,
-        desc = "A cloth bandage that steams bleeding, heals minor wounds, and prevents future wounds.",
+        desc = "A cloth bandage that stems bleeding, heals minor wounds, and prevents future wounds.",
     },
     ["Barbed_Wire"] = {
         name = "Barbed Wire Fence",

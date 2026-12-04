@@ -1526,7 +1526,7 @@ data.nodes = {
         tree = "Creature_Chew",
         x = 270,
         y = 140,
-        desc = "Increased Movement Imparing Resistance",
+        desc = "Increased Movement Impairing Resistance",
         levels = "+5% chance to Resist Slow\\n+10% chance to Resist Slow\\n+20% chance to Resist Slow\\n+40% chance to Resist Slow",
     },
     ["Creature_Chew_Stamina"] = {
